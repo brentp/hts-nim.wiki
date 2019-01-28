@@ -9,6 +9,7 @@ additions to this page are very much welcomed!
 ## Repos using hts-nim
 
 * https://github.com/Avsecz/nimnexus (command-line tools for ChIP-nexus data)
+* https://github.com/SeqOne/kraf (kmer-based allele frequency calibration)
 * https://github.com/brentp/duphold (annotated SV VCF with coverage from BAM)
 * https://github.com/brentp/mosdepth (fast coverage calculation from BAM)
 
