@@ -5,6 +5,7 @@ additions to this page are very much welcomed!
 * (VCF) looking at allele balance on mitochondrial chromosomes: https://gist.github.com/brentp/ac0169cce003ddc8d7b4b50940dc3f42
 * (BAM) counting sequence motifs in a BAM: https://brentp.github.io/post/nim-mundane2/
 * (BAM+cigar operations) don't pileup : https://brentp.github.io/post/no-pile/
+* (Fai for fasta): https://github.com/brentp/hts-nim/wiki/Fai-example
 
 ## Repos using hts-nim
 
