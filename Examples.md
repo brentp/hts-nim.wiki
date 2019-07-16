@@ -15,5 +15,6 @@ additions to this page are very much welcomed!
 * [brentp/duphold](https://github.com/brentp/duphold) annotate an SV VCF with coverage from BAM
 * [brentp/mosdepth](https://github.com/brentp/mosdepth) fast coverage calculation from BAM
 * [papaemmelab/split_bed_by_index](https://github.com/papaemmelab/split_bed_by_index) split a BAM file by estimated read counts.
+* [andreas-wilm/decontaminate](https://bitbucket.org/andreas-wilm/decontanimate/src/master/) Decontaminate FastQ files
 
 
