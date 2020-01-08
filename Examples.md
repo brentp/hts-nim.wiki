@@ -13,6 +13,8 @@ additions to this page are very much welcomed!
 * [SeqOne/kraf](https://github.com/SeqOne/kraf) kmer-based allele frequency calibration
 * [papaemmelab/split_bed_by_reads](https://github.com/papaemmelab/split_bed_by_reads) BAM and bed file reading
 * [brentp/duphold](https://github.com/brentp/duphold) annotate an SV VCF with coverage from BAM
+* [brentp/somalier](https://github.com/brentp/somalier) fast kinship estimation and validation from CRAM/BAM/VCF/GVCF
+* [brentp/slivar](https://github.com/brentp/slivar) simple expressions to filter and annotate VCFs
 * [brentp/mosdepth](https://github.com/brentp/mosdepth) fast coverage calculation from BAM
 * [papaemmelab/split_bed_by_index](https://github.com/papaemmelab/split_bed_by_index) split a BAM file by estimated read counts.
 * [andreas-wilm/decontanimate](https://bitbucket.org/andreas-wilm/decontanimate/src/master/) Decontaminate FastQ files
