@@ -11,6 +11,7 @@ additions to this page are very much welcomed!
 
 * [Avsecz/nimnexus](https://github.com/Avsecz/nimnexus) command-line tools for ChIP-nexus data
 * [SeqOne/kraf](https://github.com/SeqOne/kraf) kmer-based allele frequency calibration
+* [SeqOne/clinvcf](https://github.com/SeqOne/clinvcf) make a VCF directly from clinvar XML
 * [papaemmelab/split_bed_by_reads](https://github.com/papaemmelab/split_bed_by_reads) BAM and bed file reading
 * [danielecook/seq-collection](https://github.com/danielecook/seq-collection) extensive utilities for BAM and VCF
 * [brentp/duphold](https://github.com/brentp/duphold) annotate an SV VCF with coverage from BAM
