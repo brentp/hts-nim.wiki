@@ -18,6 +18,7 @@ additions to this page are very much welcomed!
 * [brentp/somalier](https://github.com/brentp/somalier) fast kinship estimation and validation from CRAM/BAM/VCF/GVCF
 * [brentp/slivar](https://github.com/brentp/slivar) simple expressions to filter and annotate VCFs
 * [brentp/mosdepth](https://github.com/brentp/mosdepth) fast coverage calculation from BAM
+* [NatPRoach/conduit](https://github.com/NatPRoach/conduit) reference-free transcriptome assembly 
 * [papaemmelab/split_bed_by_index](https://github.com/papaemmelab/split_bed_by_index) split a BAM file by estimated read counts.
 * [andreas-wilm/decontanimate](https://bitbucket.org/andreas-wilm/decontanimate/src/master/) Decontaminate FastQ files
 * [telatin/covtools](https://github.com/telatin/covtools) various tools for coverage analysis
