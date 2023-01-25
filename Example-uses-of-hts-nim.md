@@ -9,7 +9,7 @@ additions to this page are very much welcomed!
 
 ## Repos using hts-nim
 
-* [andreas-wilm/quad] mapping base-qualities in bam files
+* [andreas-wilm/quad](https://github.com/andreas-wilm/quad) mapping base-qualities in bam files
 * [Avsecz/nimnexus](https://github.com/Avsecz/nimnexus) command-line tools for ChIP-nexus data
 * [SeqOne/kraf](https://github.com/SeqOne/kraf) kmer-based allele frequency calibration
 * [SeqOne/clinvcf](https://github.com/SeqOne/clinvcf) make a VCF directly from clinvar XML
